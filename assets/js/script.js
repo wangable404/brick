@@ -66,6 +66,7 @@ function openModal(target) {
 
 function closeModal() {
   modal.classList.remove("active");
+  navbarMobile.classList.remove("active");
   hideAllModals();
 }
 

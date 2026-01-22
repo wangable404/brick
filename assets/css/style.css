@@ -1434,6 +1434,7 @@ a {
   z-index: 999;
 }
 .modal-content {
+  width: 95%;
   max-width: 596px;
   padding: 60px 40px 40px;
   background-color: #fff;
@@ -1802,6 +1803,15 @@ a {
   }
   .header {
     height: 826px;
+  }
+  .modal-content{
+    padding: 40px 15px 15px;
+  }
+  .modal-content__form{
+    grid-template-columns: 1fr;
+  }
+  .modal-content__inp.file{
+    grid-column: span 1;
   }
   .nav-contacts__tel {
     display: none;
